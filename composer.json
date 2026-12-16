@@ -22,12 +22,17 @@
         "milpa": {
             "capability": {
                 "id": "web-search",
-                "title": "Search the web via a LAN SearXNG — governed as a third-party egress",
+                "title": "Search the web via a configured SearXNG endpoint — governed as a third-party egress",
                 "unlocks": [
                     "web:search"
                 ],
-                "provides": [],
-                "briefing": "This app can search the web (web:search) — read-only locally, but the query leaves the machine, so the gate asks before the crossing.",
+                "provides": [
+                    "search.web"
+                ],
+                "briefing": "Web Search (milpa/web-search) contributes the governed `web:search` operation (Milpa\\WebSearch\\WebSearchOperations) backed by Milpa\\WebSearch\\Searx and Milpa\\WebSearch\\Search. Locally read-only (`Mutation::None`), marked `Externality::ThirdParty` so outbound queries pass through the egress gate. Configure the SearXNG endpoint via app config/overlay; never bypass the operation with raw curl or file_get_contents.",
+                "contracts": {
+                    "search.web": "Milpa\\WebSearch\\Search"
+                },
                 "operations": [
                     "Milpa\\WebSearch\\WebSearchOperations"
                 ]
