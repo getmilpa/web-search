@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/getmilpa/web-search/compare/v0.3.0...v0.3.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **manifest:** upgrade capability briefing, contracts, and metadata ([#17](https://github.com/getmilpa/web-search/issues/17)) ([43b0a74](https://github.com/getmilpa/web-search/commit/43b0a74f54a4bb79fd442b21c9123b9b2da47b55))
+
 ## [0.3.0](https://github.com/getmilpa/web-search/compare/v0.2.1...v0.3.0) (2026-09-08)
 
 
